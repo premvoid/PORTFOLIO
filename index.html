@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prem — AI/ML Engineer in the making</title>
+  <meta name="description" content="Prem, 19, AI-ML student. Building, breaking, and learning in public. code, coffee, repeat." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@300;400;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: "#0f62fe",
+            "blue-60": "#0043ce",
+            "blue-80": "#002d9c",
+            "blue-hover": "#0050e6",
+            ink: "#161616",
+            "ink-muted": "#525252",
+            "ink-subtle": "#8c8c8c",
+            canvas: "#ffffff",
+            "surface-1": "#f4f4f4",
+            "surface-2": "#e0e0e0",
+            "inverse-canvas": "#161616",
+            "inverse-surface-1": "#262626",
+            "inverse-ink": "#ffffff",
+            "inverse-ink-muted": "#c6c6c6",
+            hairline: "#e0e0e0",
+            "hairline-strong": "#161616",
+            success: "#24a148",
+            warning: "#f1c21b",
+            error: "#da1e28",
+          },
+          fontFamily: {
+            sans: ['"IBM Plex Sans"', "Helvetica Neue", "Arial", "sans-serif"],
+            mono: ['"IBM Plex Mono"', "ui-monospace", "monospace"],
+          },
+          borderRadius: {
+            none: "0px",
+            xs: "2px",
+            sm: "4px",
+          },
+          maxWidth: {
+            grid: "1584px",
+          },
+          spacing: {
+            section: "96px",
+          },
+        },
+      },
+    };
+  </script>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body class="bg-canvas text-ink font-sans antialiased">
+
+  <!-- Utility bar -->
+  <div class="hidden md:block bg-surface-1 text-ink-muted utility-bar">
+    <div class="mx-auto max-w-grid px-4 md:px-8 h-8 flex items-center justify-between text-caption">
+      <span class="tracking-caption">Pune, India · Available for collaborations</span>
+      <div class="flex items-center gap-6">
+        <a href="https://github.com/premvoid" target="_blank" rel="noopener" class="hover:text-primary transition-colors">GitHub</a>
+        <a href="https://www.instagram.com/premm.ts" target="_blank" rel="noopener" class="hover:text-primary transition-colors">Instagram</a>
+        <a href="#contact" class="hover:text-primary transition-colors">Contact</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Top nav -->
+  <header id="nav" class="sticky top-0 z-50 bg-canvas border-b border-hairline">
+    <nav class="mx-auto max-w-grid px-4 md:px-8 h-12 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-2 group">
+        <span class="grid place-items-center w-6 h-6 bg-primary text-white text-[13px] font-semibold leading-none">P</span>
+        <span class="text-body-sm font-semibold tracking-wide">PREM</span>
+      </a>
+
+      <ul class="hidden md:flex items-center gap-8 text-body-sm text-ink-muted">
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#work" class="nav-link">Work</a></li>
+        <li><a href="#stack" class="nav-link">Stack</a></li>
+        <li><a href="#writing" class="nav-link">Writing</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <div class="flex items-center gap-3">
+        <a href="https://github.com/premvoid" target="_blank" rel="noopener" class="hidden md:inline-flex btn-tertiary">View code</a>
+        <button id="menuBtn" class="md:hidden p-2 -mr-2 text-ink" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 5h14M3 10h14M3 15h14"/></svg>
+        </button>
+      </div>
+    </nav>
+    <!-- mobile menu -->
+    <div id="mobileMenu" class="md:hidden hidden border-t border-hairline">
+      <ul class="px-4 py-2 text-body-sm text-ink-muted flex flex-col">
+        <li><a href="#about" class="block py-3 border-b border-hairline mobile-link">About</a></li>
+        <li><a href="#work" class="block py-3 border-b border-hairline mobile-link">Work</a></li>
+        <li><a href="#stack" class="block py-3 border-b border-hairline mobile-link">Stack</a></li>
+        <li><a href="#writing" class="block py-3 border-b border-hairline mobile-link">Writing</a></li>
+        <li><a href="#contact" class="block py-3 mobile-link">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- HERO -->
+    <section class="border-b border-hairline">
+      <div class="mx-auto max-w-grid px-4 md:px-8 py-16 md:py-24">
+        <div class="grid md:grid-cols-12 gap-10 md:gap-8 items-center">
+          <div class="md:col-span-8">
+            <p class="eyebrow mb-5 reveal">AI/ML · Student · Builder</p>
+            <h1 class="display-xl reveal mb-6">
+              Hi, I'm Prem.<br />
+              <span class="text-ink-muted">I build with code,</span><br />
+              <span class="text-primary">coffee, repeat.</span>
+            </h1>
+            <p class="subhead text-ink-muted max-w-xl reveal mb-8">
+              Nineteen, in my second year studying Artificial Intelligence &amp; Machine Learning.
+              I'm learning out loud — shipping small things, breaking them, and figuring out how
+              machines actually think.
+            </p>
+            <div class="flex flex-wrap gap-4 reveal">
+              <a href="#work" class="btn-primary">See what I'm building</a>
+              <a href="https://github.com/premvoid" target="_blank" rel="noopener" class="btn-tertiary">GitHub ↗</a>
+            </div>
+
+            <div class="mt-10 flex flex-wrap gap-x-10 gap-y-4 reveal">
+              <div>
+                <p class="display-md text-ink">19</p>
+                <p class="caption text-ink-subtle">Years old</p>
+              </div>
+              <div>
+                <p class="display-md text-ink">2nd</p>
+                <p class="caption text-ink-subtle">Year, AI-ML</p>
+              </div>
+              <div>
+                <p class="display-md text-ink">∞</p>
+                <p class="caption text-ink-subtle">Cups of coffee</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="md:col-span-4 reveal">
+            <figure class="border border-hairline p-3 bg-surface-1">
+              <img src="prem.jpeg" alt="Portrait of Prem"
+                   class="w-full h-auto object-cover aspect-[4/5] grayscale hover:grayscale-0 transition-[filter] duration-500" />
+              <figcaption class="mt-3 flex items-center justify-between text-caption text-ink-subtle">
+                <span>Prem · Pune</span>
+                <span class="font-mono">2026</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE / NOW -->
+    <section class="bg-surface-1 border-b border-hairline overflow-hidden">
+      <div class="mx-auto max-w-grid px-4 md:px-8 py-6">
+        <div class="flex items-center gap-3 text-body-sm text-ink-muted">
+          <span class="w-2 h-2 bg-success inline-block"></span>
+          <span class="font-mono text-ink">now:</span>
+          <span class="marquee-mask flex-1 overflow-hidden">
+            <span class="marquee-track inline-block whitespace-nowrap">
+              Learning transformer architectures &nbsp;·&nbsp; Building a personal AI toolkit &nbsp;·&nbsp; Exploring computer vision &nbsp;·&nbsp; Open to hackathons and student collabs &nbsp;·&nbsp; Learning transformer architectures &nbsp;·&nbsp; Building a personal AI toolkit &nbsp;·&nbsp; Exploring computer vision &nbsp;·&nbsp; Open to hackathons and student collabs &nbsp;·
+            </span>
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="scroll-mt-16 border-b border-hairline">
+      <div class="mx-auto max-w-grid px-4 md:px-8 py-section">
+        <p class="eyebrow mb-4">About</p>
+        <div class="grid md:grid-cols-12 gap-8">
+          <h2 class="display-lg md:col-span-5 reveal">A student<br/>treating ML<br/>as a craft.</h2>
+          <div class="md:col-span-7 md:col-start-6 space-y-6 text-body-lg text-ink-muted reveal">
+            <p>
+              I'm Prem — a 19-year-old from Pune who got pulled into AI/ML because I wanted to
+              understand how a model turns noise into sense. Two years into the degree, I'm less
+              interested in buzzwords and more in the boring, beautiful mechanics underneath.
+            </p>
+            <p>
+              Most days you'll find me reading papers I don't fully get, replicating notebooks,
+              and breaking my own code at 2am. I believe the fastest way to learn is to build
+              something small, ship it, and let it be wrong in public.
+            </p>
+            <p>
+              <span class="text-ink font-semibold">code, coffee, repeat</span> isn't a slogan — it's
+              the loop I actually live in.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WORK -->
+    <section id="work" class="scroll-mt-16 bg-surface-1 border-b border-hairline">
+      <div class="mx-auto max-w-grid px-4 md:px-8 py-section">
+        <div class="flex items-end justify-between mb-10">
+          <div>
+            <p class="eyebrow mb-4">Selected work</p>
+            <h2 class="display-md">Things I've built &amp; broken.</h2>
+          </div>
+          <a href="https://github.com/premvoid" target="_blank" rel="noopener" class="hidden md:inline-flex btn-ghost">All repos ↗</a>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-px bg-hairline border border-hairline">
+          <!-- card 1 -->
+          <article class="bg-surface-1 p-8 md:p-10 group hover:bg-canvas transition-colors reveal">
+            <div class="flex items-center justify-between mb-6">
+              <span class="caption font-mono text-ink-subtle">001 — ML</span>
+              <span class="caption text-ink-subtle">2026</span>
+            </div>
+            <h3 class="card-title mb-3 group-hover:text-primary transition-colors">Handwritten digit classifier</h3>
+            <p class="body text-ink-muted mb-6">
+              A from-scratch neural net trained on MNIST to really feel backprop — no frameworks
+              hiding the math. Then rebuilt it in PyTorch to compare.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="tag">Python</span><span class="tag">NumPy</span><span class="tag">PyTorch</span>
+            </div>
+            <a href="https://github.com/premvoid" target="_blank" rel="noopener" class="ghost-link">View project ↗</a>
+          </article>
+
+          <!-- card 2 -->
+          <article class="bg-surface-1 p-8 md:p-10 group hover:bg-canvas transition-colors reveal">
+            <div class="flex items-center justify-between mb-6">
+              <span class="caption font-mono text-ink-subtle">002 — NLP</span>
+              <span class="caption text-ink-subtle">2026</span>
+            </div>
+            <h3 class="card-title mb-3 group-hover:text-primary transition-colors">Local RAG notes assistant</h3>
+            <p class="body text-ink-muted mb-6">
+              A retrieval-augmented chatbot that answers questions from my own lecture notes,
+              running fully offline with a small open model.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="tag">LangChain</span><span class="tag">FAISS</span><span class="tag">Ollama</span>
+            </div>
+            <a href="https://github.com/premvoid" target="_blank" rel="noopener" class="ghost-link">View project ↗</a>
+          </article>
+
+          <!-- card 3 -->
+          <article class="bg-surface-1 p-8 md:p-10 group hover:bg-canvas transition-colors reveal">
+            <div class="flex items-center justify-between mb-6">
+              <span class="caption font-mono text-ink-subtle">003 — CV</span>
+              <span class="caption text-ink-subtle">2025</span>
+            </div>
+            <h3 class="card-title mb-3 group-hover:text-primary transition-colors">Real-time object detector</h3>
+            <p class="body text-ink-muted mb-6">
+              A webcam-backed YOLO demo that labels objects live — my first real taste of
+              computer vision beyond toy datasets.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="tag">OpenCV</span><span class="tag">YOLO</span><span class="tag">Python</span>
+            </div>
+            <a href="https://github.com/premvoid" target="_blank" rel="noopener" class="ghost-link">View project ↗</a>
+          </article>
+
+          <!-- card 4 -->
+          <article class="bg-surface-1 p-8 md:p-10 group hover:bg-canvas transition-colors reveal">
+            <div class="flex items-center justify-between mb-6">
+              <span class="caption font-mono text-ink-subtle">004 — WEB</span>
+              <span class="caption text-ink-subtle">2025</span>
+            </div>
+            <h3 class="card-title mb-3 group-hover:text-primary transition-colors">This portfolio</h3>
+            <p class="body text-ink-muted mb-6">
+              Hand-built with the Carbon design language — flat squares, light display type, one
+              confident blue. No template, no framework soup.
+            </p>
+            <div class="flex flex-wrap gap-2 mb-6">
+              <span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">JS</span><span class="tag">Tailwind</span>
+            </div>
+            <a href="https://github.com/premvoid" target="_blank" rel="noopener" class="ghost-link">View project ↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- STACK -->
+    <section id="stack" class="scroll-mt-16 border-b border-hairline">
+      <div class="mx-auto max-w-grid px-4 md:px-8 py-section">
+        <p class="eyebrow mb-4">Toolkit</p>
+        <h2 class="display-md mb-10">What's in the bag.</h2>
+
+        <div class="grid md:grid-cols-3 gap-px bg-hairline border border-hairline">
+          <div class="bg-canvas p-8 reveal">
+            <h3 class="card-title mb-4">Languages</h3>
+            <ul class="space-y-2 text-body text-ink-muted">
+              <li class="flex justify-between"><span>Python</span><span class="caption text-ink-subtle">daily</span></li>
+              <li class="flex justify-between"><span>JavaScript</span><span class="caption text-ink-subtle">growing</span></li>
+              <li class="flex justify-between"><span>SQL</span><span class="caption text-ink-subtle">learning</span></li>
+              <li class="flex justify-between"><span>C++</span><span class="caption text-ink-subtle">basics</span></li>
+            </ul>
+          </div>
+          <div class="bg-canvas p-8 reveal">
+            <h3 class="card-title mb-4">ML &amp; Data</h3>
+            <ul class="space-y-2 text-body text-ink-muted">
+              <li class="flex justify-between"><span>PyTorch</span><span class="caption text-ink-subtle">core</span></li>
+              <li class="flex justify-between"><span>scikit-learn</span><span class="caption text-ink-subtle">core</span></li>
+              <li class="flex justify-between"><span>Pandas / NumPy</span><span class="caption text-ink-subtle">core</span></li>
+              <li class="flex justify-between"><span>Hugging Face</span><span class="caption text-ink-subtle">exploring</span></li>
+            </ul>
+          </div>
+          <div class="bg-canvas p-8 reveal">
+            <h3 class="card-title mb-4">Web &amp; Tooling</h3>
+            <ul class="space-y-2 text-body text-ink-muted">
+              <li class="flex justify-between"><span>HTML / CSS</span><span class="caption text-ink-subtle">solid</span></li>
+              <li class="flex justify-between"><span>Git / GitHub</span><span class="caption text-ink-subtle">solid</span></li>
+              <li class="flex justify-between"><span>Tailwind</span><span class="caption text-ink-subtle">growing</span></li>
+              <li class="flex justify-between"><span>Jupyter</span><span class="caption text-ink-subtle">daily</span></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- WRITING -->
+    <section id="writing" class="scroll-mt-16 bg-surface-1 border-b border-hairline">
+      <div class="mx-auto max-w-grid px-4 md:px-8 py-section">
+        <p class="eyebrow mb-4">Writing &amp; notes</p>
+        <h2 class="display-md mb-10">Learning in public.</h2>
+
+        <div class="border border-hairline divide-y divide-hairline bg-canvas">
+          <a href="#" class="block p-6 md:p-8 hover:bg-surface-1 transition-colors group">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+              <div>
+                <h3 class="card-title group-hover:text-primary transition-colors">Backprop, without the hand-waving</h3>
+                <p class="body text-ink-muted mt-1">The mental model that finally made gradients click for me.</p>
+              </div>
+              <span class="caption font-mono text-ink-subtle whitespace-nowrap">coming soon</span>
+            </div>
+          </a>
+          <a href="#" class="block p-6 md:p-8 hover:bg-surface-1 transition-colors group">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+              <div>
+                <h3 class="card-title group-hover:text-primary transition-colors">Running an LLM on my own laptop</h3>
+                <p class="body text-ink-muted mt-1">Notes from going fully offline with Ollama + RAG.</p>
+              </div>
+              <span class="caption font-mono text-ink-subtle whitespace-nowrap">coming soon</span>
+            </div>
+          </a>
+          <a href="#" class="block p-6 md:p-8 hover:bg-surface-1 transition-colors group">
+            <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-2">
+              <div>
+                <h3 class="card-title group-hover:text-primary transition-colors">Why I stopped copying notebooks</h3>
+                <p class="body text-ink-muted mt-1">On building the boring parts yourself to actually learn.</p>
+              </div>
+              <span class="caption font-mono text-ink-subtle whitespace-nowrap">coming soon</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA BANNER -->
+    <section class="cta-banner">
+      <div class="mx-auto max-w-grid px-4 md:px-8">
+        <div class="grid md:grid-cols-12 gap-8 items-center">
+          <div class="md:col-span-8">
+            <h2 class="text-white font-light text-3xl md:text-[42px] leading-[1.2] mb-3">Let's build something small and smart.</h2>
+            <p class="text-white/80 text-body-lg max-w-xl">
+              I'm always up for a study group, a hackathon team, or just comparing notes on a messy model.
+            </p>
+          </div>
+          <div class="md:col-span-4 md:text-right">
+            <a href="#contact" class="inline-flex bg-white text-primary px-4 py-3 text-button hover:bg-white/90 transition-colors">Get in touch</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="scroll-mt-16 border-b border-hairline">
+      <div class="mx-auto max-w-grid px-4 md:px-8 py-section">
+        <div class="grid md:grid-cols-12 gap-8">
+          <div class="md:col-span-5">
+            <p class="eyebrow mb-4">Contact</p>
+            <h2 class="display-md mb-6">Say hello.</h2>
+            <p class="body text-ink-muted mb-8 max-w-sm">
+              The fastest way to reach me is email or Instagram. I read everything, even the
+              "hi, are you open to..." messages.
+            </p>
+            <ul class="space-y-3 text-body">
+              <li><span class="caption text-ink-subtle block">Email</span><a href="mailto:prem@example.com" class="ghost-link">prem@example.com</a></li>
+              <li><span class="caption text-ink-subtle block">GitHub</span><a href="https://github.com/premvoid" target="_blank" rel="noopener" class="ghost-link">@premvoid ↗</a></li>
+              <li><span class="caption text-ink-subtle block">Instagram</span><a href="https://www.instagram.com/premm.ts" target="_blank" rel="noopener" class="ghost-link">@premm.ts ↗</a></li>
+              <li><span class="caption text-ink-subtle block">Location</span><span class="text-ink">Pune, India</span></li>
+            </ul>
+          </div>
+
+          <div class="md:col-span-6 md:col-start-7">
+            <form id="contactForm" class="border border-hairline bg-canvas p-8" novalidate>
+              <div class="space-y-5">
+                <div>
+                  <label for="name" class="caption block mb-2 text-ink-muted">Name</label>
+                  <input id="name" name="name" type="text" class="carbon-input" placeholder="Your name" required />
+                  <p class="error-msg hidden">Please enter your name.</p>
+                </div>
+                <div>
+                  <label for="email" class="caption block mb-2 text-ink-muted">Email</label>
+                  <input id="email" name="email" type="email" class="carbon-input" placeholder="you@domain.com" required />
+                  <p class="error-msg hidden">Please enter a valid email.</p>
+                </div>
+                <div>
+                  <label for="message" class="caption block mb-2 text-ink-muted">Message</label>
+                  <textarea id="message" name="message" rows="4" class="carbon-input resize-none" placeholder="What's on your mind?" required></textarea>
+                  <p class="error-msg hidden">Please enter a message.</p>
+                </div>
+                <button type="submit" class="btn-primary w-full justify-center">Send message</button>
+                <p id="formSuccess" class="hidden text-success body-sm">Thanks — this is a demo form, but the handshake worked. ✶</p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="mx-auto max-w-grid px-4 md:px-8">
+      <div class="grid md:grid-cols-12 gap-8 pb-12 border-b border-inverse-surface-1">
+        <div class="md:col-span-4">
+          <span class="grid place-items-center w-6 h-6 bg-primary text-white text-[13px] font-semibold leading-none mb-4">P</span>
+          <p class="text-inverse-ink font-light text-2xl">Prem</p>
+          <p class="text-inverse-ink-muted body-sm mt-2 max-w-xs">code, coffee, repeat. AI-ML student building in public from Pune.</p>
+        </div>
+        <div class="md:col-span-2 md:col-start-7">
+          <p class="caption text-inverse-ink-muted mb-4">Explore</p>
+          <ul class="space-y-2 text-body-sm">
+            <li><a href="#about" class="footer-link">About</a></li>
+            <li><a href="#work" class="footer-link">Work</a></li>
+            <li><a href="#stack" class="footer-link">Stack</a></li>
+            <li><a href="#writing" class="footer-link">Writing</a></li>
+          </ul>
+        </div>
+        <div class="md:col-span-2">
+          <p class="caption text-inverse-ink-muted mb-4">Connect</p>
+          <ul class="space-y-2 text-body-sm">
+            <li><a href="https://github.com/premvoid" target="_blank" rel="noopener" class="footer-link">GitHub</a></li>
+            <li><a href="https://www.instagram.com/premm.ts" target="_blank" rel="noopener" class="footer-link">Instagram</a></li>
+            <li><a href="mailto:prem@example.com" class="footer-link">Email</a></li>
+          </ul>
+        </div>
+        <div class="md:col-span-2">
+          <p class="caption text-inverse-ink-muted mb-4">Elsewhere</p>
+          <ul class="space-y-2 text-body-sm">
+            <li><a href="#" class="footer-link">LinkedIn</a></li>
+            <li><a href="#" class="footer-link">X / Twitter</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="py-6 flex flex-col md:flex-row md:items-center md:justify-between gap-2 text-caption text-inverse-ink-muted">
+        <span>© 2026 Prem. Built with the Carbon design language.</span>
+        <span class="font-mono">IBM Plex Sans · #0f62fe</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
