@@ -29,6 +29,11 @@
 
 * { box-sizing: border-box; }
 
+/* Prevent any element from causing horizontal overflow */
+html, body { max-width: 100%; overflow-x: hidden; }
+
+img, svg, video { max-width: 100%; height: auto; }
+
 html { scroll-behavior: smooth; }
 
 body {
@@ -173,4 +178,63 @@ body {
 @media (prefers-reduced-motion: reduce) {
   * { animation: none !important; scroll-behavior: auto !important; transition: none !important; }
   .reveal { opacity: 1; transform: none; }
+}
+
+/* ============================================================
+   Responsive refinements
+   Targets: phones (<=480), large phones/tablets (481-1024),
+   desktop (>=1024), and ultrawide (>=1584).
+   ============================================================ */
+
+/* Section padding scales down on small screens */
+@media (max-width: 768px) {
+  .py-section { padding-top: 56px; padding-bottom: 56px; }
+}
+
+@media (max-width: 480px) {
+  .py-section { padding-top: 44px; padding-bottom: 44px; }
+
+  /* Tighten horizontal gutters on the smallest screens */
+  .max-w-grid.px-4,
+  .mx-auto.max-w-grid .px-4 { padding-left: 16px; padding-right: 16px; }
+
+  /* Stack the hero portrait below text and constrain its width */
+  .grid.md\:grid-cols-12 { display: block; }
+  .md\:col-span-4 { max-width: 280px; margin: 0 auto; }
+  .md\:col-span-8 { margin-bottom: 32px; }
+
+  /* Hero stat row: allow wrap and reduce spacing */
+  .mt-10.flex { gap: 20px 24px; }
+  .display-md { font-size: 32px; }
+
+  /* CTA banner: stack text and button */
+  .cta-banner .grid { display: block; }
+  .cta-banner .md\:col-span-4 { margin-top: 24px; text-align: left !important; }
+
+  /* Contact: stack the two columns */
+  .grid.md\:grid-cols-12 { display: block; }
+  .md\:col-span-6.md\:col-start-7 { margin-top: 40px; }
+
+  /* Trim long mono captions so they don't push width */
+  .caption.font-mono { letter-spacing: 0; }
+}
+
+/* Tablet portrait (481-767): the existing `md:` layout kicks in at
+   768px, so below that we keep things stacked but tidy. */
+@media (min-width: 481px) and (max-width: 767px) {
+  .md\:col-span-4 { max-width: 320px; margin-left: auto; margin-right: auto; }
+  .md\:col-span-7.md\:col-start-6 { grid-column-start: 1; }
+  .md\:col-span-6.md\:col-start-7 { grid-column-start: 1; margin-top: 40px; }
+}
+
+/* Stack cards to a single column earlier on narrow tablets */
+@media (max-width: 640px) {
+  .grid.md\:grid-cols-2 { grid-template-columns: 1fr; }
+  .grid.md\:grid-cols-3 { grid-template-columns: 1fr; }
+}
+
+/* Large desktop / ultrawide: keep content centered, already
+   capped by max-w-grid; just give the hero a touch more air. */
+@media (min-width: 1584px) {
+  .display-xl { font-size: 76px; }
 }
